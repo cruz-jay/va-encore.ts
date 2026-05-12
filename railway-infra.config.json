@@ -2,7 +2,7 @@
   "$schema": "https://encore.dev/schemas/infra.schema.json",
   "sql_servers": [
     {
-      "host": "viaduct.proxy.rlwy.net:19967",
+      "host": "maglev.proxy.rlwy.net:33873",
 
       "tls_config": {
         "disable_ca_validation": true
